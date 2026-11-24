@@ -1,0 +1,158 @@
+{
+    "common": {
+        "dashboard": "Dashboard",
+        "devices": "Devices",
+        "telemetry": "Telemetry",
+        "status": "Status",
+        "online": "Online",
+        "offline": "Offline",
+        "refresh": "Refresh",
+        "loading": "Loading...",
+        "theme": "Theme",
+        "language": "Language"
+    },
+    "login": {
+        "title": "Transmission Lines Monitoring",
+        "subtitle": "Enter your account details",
+        "email": "Email Address",
+        "password": "Password",
+        "submit": "Sign In",
+        "defaultError": "Invalid email or password."
+    },
+    "dashboard": {
+        "loading": "Loading station information...",
+        "defaultError": "No device is linked to your account.",
+        "noDeviceTitle": "No Device Found",
+        "online": "Station Online",
+        "offline": "Connection Lost",
+        "macAddress": "Hardware ID (MAC)",
+        "signalStrength": "Signal Strength",
+        "flowRate": "Instant Flow Rate"
+    },
+    "deviceDetails": {
+        "loading": "Loading device information...",
+        "notFound": "Requested device not found.",
+        "backToList": "Back to devices list",
+        "online": "Online",
+        "offline": "Offline",
+        "unknown": "Unknown",
+        "stationOwner": "Station Operator",
+        "selectOwnerPlaceholder": "Select Owner",
+        "assignBtn": "Assign"
+    },
+    "adminLayout": {
+        "systemTitle": "Fluid Flow Monitoring System",
+        "stationPanel": "Station Operator Panel",
+        "logout": "Sign Out"
+    },
+    "superDashboard": {
+        "title": "Flowmeter & Transmission Stations",
+        "subtitle": "Monitor and manage pipeline devices status",
+        "newDeviceBtn": "Register New Station",
+        "searchPlaceholder": "Search by station name or MAC...",
+        "filterAll": "All Statuses",
+        "filterOnline": "Online Stations",
+        "filterOffline": "Offline Stations",
+        "loading": "Fetching stations status...",
+        "noDevicesFound": "No stations matched your search.",
+        "online": "Online",
+        "offline": "Offline",
+        "valveStatus": "Valve Status",
+        "valveOpen": "Open",
+        "valveClosed": "Closed",
+        "stationOwner": "Station Operator",
+        "unassigned": "Unassigned",
+        "viewDetailsBtn": "Live View & Full Control",
+        "prevPage": "Previous",
+        "nextPage": "Next",
+        "pageInfo": "Page {page} of {totalPages}"
+    },
+    "usersManagement": {
+        "title": "User & Access Management",
+        "subtitle": "Create user accounts and manage active status",
+        "newUserBtn": "New User",
+        "searchPlaceholder": "Search by name or email...",
+        "colFullName": "Full Name",
+        "colEmail": "Email",
+        "colRole": "Role",
+        "colAssignedStation": "Assigned Station",
+        "colStatus": "Status",
+        "colActions": "Actions",
+        "roleSuper": "Super Admin",
+        "roleAdmin": "Regional Admin",
+        "noStation": "No Station",
+        "statusActive": "Active",
+        "statusInactive": "Inactive",
+        "actionActivate": "Activate",
+        "actionDeactivate": "Deactivate",
+        "modalTitle": "Register New User",
+        "formFullName": "Full Name",
+        "formEmail": "User Email",
+        "formPassword": "Password",
+        "formRole": "User Role",
+        "roleAdminOption": "Regional Admin (ADMIN)",
+        "roleSuperOption": "Super Admin (SUPER)",
+        "cancelBtn": "Cancel",
+        "submitBtn": "Create Account",
+        "createError": "Failed to create user",
+        "statusError": "Failed to update status"
+    },
+    "superAdminLayout": {
+        "title": "SCADA Control & Command Center",
+        "roleBadge": "Super Admin",
+        "navStations": "Stations",
+        "navUsers": "Users & Operators",
+        "logout": "Logout"
+    },
+    "createDeviceModal": {
+        "title": "Register New Station",
+        "fieldName": "Station / Pipeline Name",
+        "placeholderName": "e.g. Pump Station #3",
+        "fieldMac": "Hardware ID (MAC Address)",
+        "fieldOwner": "Station Operator (Optional)",
+        "unassignedOption": "Do not assign (Currently Unassigned)",
+        "cancelBtn": "Cancel",
+        "submitBtn": "Register Device",
+        "defaultError": "Failed to register new station"
+    },
+    "telemetry": {
+        "deviceHealth": "Device Health & Telemetry Monitoring"
+    },
+    "telemetry": {
+        "deviceNotReady": "Device identifier is not ready...",
+        "chartFetchError": "Failed to fetch telemetry data",
+        "serverError": "Server Response",
+        "totalVolume": "Est. Total Water Consumed",
+        "avgFlow": "Average Flow Rate",
+        "peakFlow": "Peak Flow Recorded",
+        "avgSignal": "Avg Signal Strength",
+        "chartTitle": "Real-time & Historical Flow Telemetry",
+        "chartSubtitle": "Database time-buckets synchronized with live socket updates",
+        "refreshTooltip": "Refresh data",
+        "noData": "No data found for the selected time range.",
+        "flowLabel": "Flow Rate",
+        "units": {
+            "liter": "Liters"
+        },
+        "presets": {
+            "1h": "1h",
+            "6h": "6h",
+            "24h": "24h",
+            "7d": "7d",
+            "30d": "30d"
+        }
+    },
+    "valve": {
+        "title": "Solenoid Valve Status",
+        "statusOpen": "Valve Open",
+        "statusClosed": "Valve Closed",
+        "description": "The command is dispatched directly via MQTT QoS=1 guarantee, and telemetry awaits hardware acknowledgment (ACK).",
+        "sendingCommand": "Transmitting command to server and edge device...",
+        "ackSuccess": "Command successfully acknowledged and executed by hardware.",
+        "ackFailed": "Error: Hardware failed to execute command.",
+        "connectionError": "Connection error with server",
+        "waitingAck": "Awaiting hardware ACK...",
+        "closeAction": "Close Valve",
+        "openAction": "Open Valve"
+    }
+}

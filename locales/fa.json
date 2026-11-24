@@ -1,0 +1,158 @@
+{
+    "common": {
+        "dashboard": "داشبورد",
+        "devices": "دستگاه‌ها",
+        "telemetry": "تلمتری",
+        "status": "وضعیت",
+        "online": "آنلاین",
+        "offline": "آفلاین",
+        "refresh": "بروزرسانی",
+        "loading": "در حال دریافت اطلاعات...",
+        "theme": "حالت نمایش",
+        "language": "زبان"
+    },
+    "login": {
+        "title": "ورود به سامانه پایش خطوط انتقال",
+        "subtitle": "اطلاعات کاربری خود را وارد کنید",
+        "email": "پست الکترونیکی",
+        "password": "کلمه عبور",
+        "submit": "ورود به سامانه",
+        "defaultError": "ایمیل یا رمز عبور اشتباه است."
+    },
+    "dashboard": {
+        "loading": "در حال بارگذاری اطلاعات ایستگاه شما...",
+        "defaultError": "دستگاهی به حساب کاربری شما متصل نشده است.",
+        "noDeviceTitle": "ایستگاهی یافت نشد",
+        "online": "ایستگاه آنلاین",
+        "offline": "ارتباط قطع است",
+        "macAddress": "شناسه سخت‌افزاری (MAC)",
+        "signalStrength": "قدرت سیگنال",
+        "flowRate": "دبی لحظه‌ای"
+    },
+    "deviceDetails": {
+        "loading": "در حال بارگذاری اطلاعات دستگاه...",
+        "notFound": "دستگاه مورد نظر یافت نشد.",
+        "backToList": "بازگشت به لیست دستگاه‌ها",
+        "online": "آنلاین",
+        "offline": "آفلاین",
+        "unknown": "نامشخص",
+        "stationOwner": "مسئول ایستگاه",
+        "selectOwnerPlaceholder": "انتخاب مسئول",
+        "assignBtn": "انتخاب"
+    },
+    "adminLayout": {
+        "systemTitle": "سامانه پایش جریان سیال",
+        "stationPanel": "پنل اپراتور ایستگاه",
+        "logout": "خروج از سیستم"
+    },
+    "superDashboard": {
+        "title": "ایستگاه‌های فلومتری و انتقال",
+        "subtitle": "مشاهده و مدیریت وضعیت کل ادوات خطوط لوله",
+        "newDeviceBtn": "ثبت ایستگاه جدید",
+        "searchPlaceholder": "جستجو با نام ایستگاه یا MAC...",
+        "filterAll": "همه وضعیت‌ها",
+        "filterOnline": "ایستگاه‌های آنلاین",
+        "filterOffline": "ایستگاه‌های آفلاین",
+        "loading": "در حال دریافت وضعیت ایستگاه‌ها...",
+        "noDevicesFound": "ایستگاهی مطابق جستجو یافت نشد.",
+        "online": "آنلاین",
+        "offline": "آفلاین",
+        "valveStatus": "وضعیت شیر",
+        "valveOpen": "باز",
+        "valveClosed": "بسته",
+        "stationOwner": "مسئول ایستگاه",
+        "unassigned": "تخصیص‌نیافته",
+        "viewDetailsBtn": "مشاهده زنده و کنترل کامل",
+        "prevPage": "قبلی",
+        "nextPage": "بعدی",
+        "pageInfo": "صفحه {page} از {totalPages}"
+    },
+    "usersManagement": {
+        "title": "مدیریت کاربران و دسترسی‌ها",
+        "subtitle": "ایجاد حساب‌های کاربری و کنترل فعال/غیرفعال بودن",
+        "newUserBtn": "کاربر جدید",
+        "searchPlaceholder": "جستجو با نام یا ایمیل...",
+        "colFullName": "نام و نام خانوادگی",
+        "colEmail": "ایمیل",
+        "colRole": "نقش",
+        "colAssignedStation": "ایستگاه متصل",
+        "colStatus": "وضعیت",
+        "colActions": "عملیات",
+        "roleSuper": "راهبر ارشد",
+        "roleAdmin": "ادمین منطقه",
+        "noStation": "فاقد ایستگاه",
+        "statusActive": "فعال",
+        "statusInactive": "غیرفعال",
+        "actionActivate": "فعال‌سازی",
+        "actionDeactivate": "غیرفعال‌سازی",
+        "modalTitle": "ثبت کاربر جدید در سامانه",
+        "formFullName": "نام کامل",
+        "formEmail": "ایمیل کاربری",
+        "formPassword": "رمز عبور",
+        "formRole": "نقش کاربری",
+        "roleAdminOption": "ادمین منطقه (ADMIN)",
+        "roleSuperOption": "راهبر ارشد (SUPER)",
+        "cancelBtn": "انصراف",
+        "submitBtn": "ایجاد حساب",
+        "createError": "خطا در ایجاد کاربر",
+        "statusError": "خطا در تغییر وضعیت"
+    },
+    "superAdminLayout": {
+        "title": "مرکز کنترل و فرمان اسکادا",
+        "roleBadge": "راهبر ارشد سامانه",
+        "navStations": "ایستگاه‌ها",
+        "navUsers": "کاربران و اپراتورها",
+        "logout": "خروج"
+    },
+    "createDeviceModal": {
+        "title": "ثبت ایستگاه جدید",
+        "fieldName": "نام ایستگاه / خط انتقال",
+        "placeholderName": "مثال: ایستگاه پمپاژ شماره ۳",
+        "fieldMac": "شناسه سخت‌افزاری (MAC Address)",
+        "fieldOwner": "مسئول ایستگاه (اختیاری)",
+        "unassignedOption": "تخصیص داده نشود (فعلاً آزاد)",
+        "cancelBtn": "انصراف",
+        "submitBtn": "ثبت دستگاه",
+        "defaultError": "خطا در ثبت ایستگاه جدید"
+    },
+    "telemetry": {
+        "deviceHealth": "پایش و مانیتورینگ سلامت تجهیزات"
+    },
+    "telemetry": {
+        "deviceNotReady": "شناسه دستگاه هنوز آماده نیست...",
+        "chartFetchError": "خطا در واکشی داده‌های نمودار",
+        "serverError": "پاسخ سرور",
+        "totalVolume": "مجموع حجم مصرفی تخمینی",
+        "avgFlow": "میانگین دبی جریان",
+        "peakFlow": "پیک دبی ثبت شده",
+        "avgSignal": "میانگین آنتن‌دهی",
+        "chartTitle": "نمودار پایش دبی لحظه‌ای و تاریخی",
+        "chartSubtitle": "همگام‌سازی تایم‌باکت دیتابیس با به‌روزرسانی زنده سوکت",
+        "refreshTooltip": "بروزرسانی داده‌ها",
+        "noData": "داده‌ای برای بازه زمانی انتخابی یافت نشد.",
+        "flowLabel": "دبی جریان",
+        "units": {
+            "liter": "لیتر"
+        },
+        "presets": {
+            "1h": "۱ ساعت",
+            "6h": "۶ ساعت",
+            "24h": "۲۴ ساعت",
+            "7d": "۷ روز",
+            "30d": "۳۰ روز"
+        }
+    },
+    "valve": {
+        "title": "وضعیت شیر برقی",
+        "statusOpen": "شیر باز است",
+        "statusClosed": "شیر بسته است",
+        "description": "فرمان مستقیماً از طریق پروتکل MQTT با تضمین تحویل QoS=1 به دستگاه ارسال می‌شود و وضعیت فیدبک منتظر دریافت تاییدیه (ACK) سخت‌افزار خواهد ماند.",
+        "sendingCommand": "در حال مخابره دستور به سرور و سخت‌افزار...",
+        "ackSuccess": "دستور با موفقیت توسط سخت‌افزار تایید و اجرا شد.",
+        "ackFailed": "خطا: اجرای فرمان در سخت‌افزار با شکست مواجه شد.",
+        "connectionError": "خطا در برقراری ارتباط با سرور",
+        "waitingAck": "در انتظار تاییدیه سخت‌افزار (ACK)...",
+        "closeAction": "بستن شیر برقی",
+        "openAction": "باز کردن شیر برقی"
+    }
+}
