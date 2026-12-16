@@ -16,8 +16,8 @@ interface Props {
 }
 
 export default function TelemetryView({ deviceId, realtimeData }: Props) {
-  const { t, locale, language } = useTranslation();
-  const currentLang = locale || language || 'fa';
+  const { t, locale } = useTranslation();
+  const currentLang = locale || 'fa';
   const { resolvedTheme } = useTheme();
   const isDark = resolvedTheme === 'dark';
 
@@ -300,7 +300,7 @@ export default function TelemetryView({ deviceId, realtimeData }: Props) {
                     marginBottom: '4px',
                   }}
                   formatter={(value: any) => [`${value} L/min`, t('telemetry.flowLabel')]}
-                  labelFormatter={(label) => {
+                  labelFormatter={(label: any) => {
                     const d = new Date(label);
                     return isNaN(d.getTime())
                       ? label
