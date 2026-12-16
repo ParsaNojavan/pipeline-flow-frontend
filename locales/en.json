@@ -109,14 +109,12 @@
         "fieldName": "Station / Pipeline Name",
         "placeholderName": "e.g. Pump Station #3",
         "fieldMac": "Hardware ID (MAC Address)",
+        "fieldSimPhone": "Station Sim Number",
         "fieldOwner": "Station Operator (Optional)",
         "unassignedOption": "Do not assign (Currently Unassigned)",
         "cancelBtn": "Cancel",
         "submitBtn": "Register Device",
         "defaultError": "Failed to register new station"
-    },
-    "telemetry": {
-        "deviceHealth": "Device Health & Telemetry Monitoring"
     },
     "telemetry": {
         "deviceNotReady": "Device identifier is not ready...",
@@ -143,16 +141,33 @@
         }
     },
     "valve": {
-        "title": "Solenoid Valve Status",
-        "statusOpen": "Valve Open",
-        "statusClosed": "Valve Closed",
-        "description": "The command is dispatched directly via MQTT QoS=1 guarantee, and telemetry awaits hardware acknowledgment (ACK).",
-        "sendingCommand": "Transmitting command to server and edge device...",
-        "ackSuccess": "Command successfully acknowledged and executed by hardware.",
-        "ackFailed": "Error: Hardware failed to execute command.",
-        "connectionError": "Connection error with server",
-        "waitingAck": "Awaiting hardware ACK...",
+        "title": "Smart Valve Control",
+        "description": "Send instant open or close commands over the internet via MQTT.",
+        "statusOpen": "Open",
+        "statusClosed": "Closed",
+        "openAction": "Open Valve",
         "closeAction": "Close Valve",
-        "openAction": "Open Valve"
+        "sendingCommand": "Sending command to device...",
+        "waitingAck": "Waiting for device acknowledgment...",
+        "ackSuccess": "Command executed successfully on device.",
+        "ackFailed": "Device failed to acknowledge command.",
+        "connectionError": "Failed to connect to the server",
+        "modeSwitcherLabel": "Select control protocol",
+        "modes": {
+            "mqtt": "MQTT (Online)",
+            "sms": "SMS (Offline)"
+        },
+        "sms": {
+            "description": "Send commands via SMS when the device has no internet access.",
+            "presetsLabel": "Quick Commands",
+            "customLabel": "Custom Message",
+            "placeholder": "Enter custom SMS command...",
+            "clear": "Clear",
+            "sendAction": "Send SMS",
+            "sendingBtn": "Sending...",
+            "sending": "Sending SMS to device SIM...",
+            "sendSuccess": "SMS \"{{command}}\" sent successfully.",
+            "sendError": "Failed to send SMS"
+        }
     }
 }
